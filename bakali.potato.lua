@@ -17,14 +17,14 @@ if not (function(): boolean
 	local UserInputService = game:GetService("UserInputService")
 	local LocalPlayer = game:GetService("Players").LocalPlayer
 
-	local KEY_SYSTEM = true
+	local KEY_SYSTEM = false
 	local PLATOBOOST_SERVICE_ID = 41141
 	local PLATOBOOST_HOSTS = { "https://api.platoboost.app", "https://api.platoboost.me" }
-	local KEYLESS_USERNAMES = { "Trdpro131", "iicindu", "eleshik" }
+	local KEYLESS_USERNAMES = { "Ashforeveruh", "iicindu", "eleshik" }
 	-- The key is saved in one file, so it carries across teleports.
-	local KEY_FILE = "AliKey.txt"
-	local GUI_NAME = "AliKey"
-	local KEY_HOURS = 24
+	local KEY_FILE = ""
+	local GUI_NAME = ""
+	local KEY_HOURS = 1000
 	-- Own words for keys that are handed out. Left the hash of the word, right the real key, locked with the word itself,
 	-- so neither can be read here. The key service gives the real key to one device only. The words and keys are not written down in this file.
 	local CUSTOM_KEYS: { [string]: string } = { ["2c580fbf2cab1e3e4285466e976e960a1162f322f06e4313438a28afc2b75253"] = "710d6ca834984a031310733c948b7c", ["ac6acce413e208ba78ef837eee143a35ac263b2db3de5464cb41ecc0e8f9233a"] = "46b10482efd3508824995b7a95012a", ["3491bc4e9ac2b35c843d75bf6654fd32281a225c0b5bb3f01809b65529e0a971"] = "10374f5325933bdd38745446", ["46776ed76e988d2c5264f13bed3c5413594f68492bb4835e438edaa70bb23392"] = "5cdc0bf2644a324d802f40d6095cd1ef2399", ["c1e6ad0bb0de048d6dd4bb5c04361e9ae31fd6e09b947858c290c1f99e979461"] = "b0426f2df41c33133dae24e836247e2c", ["f10502f3ca81cbf974d045f0e59f45d7973091dbd7fdb79d8790bc6e0c24f451"] = "931975b3ced1b7b067f223ef6890e10054d0d84af4ed25d599479d983760caf14124045a9943cda5515538cb5d68f69c2f4590cac91857d34154b85af3b43bb63b216056f181af2c84b76a9e6dd5f716f2519363" }
